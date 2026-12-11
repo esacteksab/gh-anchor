@@ -5,10 +5,10 @@ go 1.27.4
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/MakeNowJust/heredoc v1.0.0
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/huh v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/huh v1.0.1
+	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/charmbracelet/log v1.0.1
 	github.com/esacteksab/httpcache v0.6.1
 	github.com/google/go-github/v91 v91.0.0
 	github.com/mattn/go-isatty v0.0.24
