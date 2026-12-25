@@ -33,7 +33,7 @@ repos:
           - -i .
 
   - repo: https://github.com/google/keep-sorted
-    rev: v0.11.1
+    rev: v0.12.0
     hooks:
       - id: keep-sorted
 
